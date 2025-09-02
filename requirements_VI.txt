@@ -1,0 +1,20 @@
+# Các thư viện cần thiết cho PageIndex
+# Dependencies required for PageIndex
+
+# OpenAI API client để gọi GPT models
+openai==1.101.0
+
+# Thư viện xử lý PDF (PyMuPDF) - công cụ chính để đọc và trích xuất text từ PDF
+pymupdf==1.26.4
+
+# Thư viện xử lý PDF thay thế (PyPDF2) - công cụ phụ trợ
+PyPDF2==3.0.1
+
+# Thư viện để load biến môi trường từ file .env
+python-dotenv==1.1.0
+
+# Thư viện đếm tokens cho OpenAI models
+tiktoken==0.11.0
+
+# Thư viện xử lý file YAML (cho config)
+pyyaml==6.0.2

@@ -1,0 +1,26 @@
+# Cấu hình mặc định cho PageIndex
+# Default configuration for PageIndex
+
+# Model OpenAI để sử dụng (mặc định: GPT-4o)
+model: "gpt-4o-2024-11-20"
+
+# Số trang để kiểm tra mục lục (mặc định: 20 trang đầu)
+toc_check_page_num: 20
+
+# Số trang tối đa mỗi node (mặc định: 10 trang)
+max_page_num_each_node: 10
+
+# Số token tối đa mỗi node (mặc định: 20000 tokens)
+max_token_num_each_node: 20000
+
+# Có thêm node ID không (yes/no, mặc định: yes)
+if_add_node_id: "yes"
+
+# Có thêm tóm tắt node không (yes/no, mặc định: no)
+if_add_node_summary: "no"
+
+# Có thêm mô tả tài liệu không (yes/no, mặc định: no)
+if_add_doc_description: "no"
+
+# Có thêm text vào node không (yes/no, mặc định: no)
+if_add_node_text: "no"
